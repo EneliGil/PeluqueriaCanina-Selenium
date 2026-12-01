@@ -1,0 +1,12 @@
+@model PeluqueriaCanina.BLL.Modelos.Dueno
+@{
+    ViewData["Title"] = "Eliminar dueño";
+}
+<h2 id="titulo-eliminar">Eliminar dueño</h2>
+<p id="detalle-dueno">¿Seguro que desea eliminar a <strong>@Model.NombreCompleto</strong>?</p>
+
+<form method="post" asp-controller="Duenos" asp-action="DeleteConfirmed">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button id="confirmar-eliminar" type="submit">Sí, eliminar</button>
+    <a id="cancelar" class="btn" asp-action="Index">Cancelar</a>
+</form>

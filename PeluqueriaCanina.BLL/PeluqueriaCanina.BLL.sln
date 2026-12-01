@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeluqueriaCanina.BLL", "PeluqueriaCanina.BLL.csproj", "{6A31ACD8-2CA4-43A5-8F34-8DB3C8CAB316}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeluqueriaCanina.DAL", "..\PeluqueriaCanina.DAL\PeluqueriaCanina.DAL.csproj", "{DCB81A97-E7D4-4D0B-9471-A8B6708068AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeluqueriaCanina.PL", "..\PeluqueriaCanina.PL\PeluqueriaCanina.PL.csproj", "{BB51ABD4-9482-412F-80C6-84A5BBBC1813}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeluqueriaCanina.Web", "..\PeluqueriaCanina.Web\PeluqueriaCanina.Web.csproj", "{338F1710-2004-21B8-52DB-E1CC21C4A1C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeluqueriaCanina.Tests", "..\PeluqueriaCanina.Tests\PeluqueriaCanina.Tests.csproj", "{9676A6A4-1133-B86A-1196-7C0C8E6F1B8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A31ACD8-2CA4-43A5-8F34-8DB3C8CAB316}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A31ACD8-2CA4-43A5-8F34-8DB3C8CAB316}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A31ACD8-2CA4-43A5-8F34-8DB3C8CAB316}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A31ACD8-2CA4-43A5-8F34-8DB3C8CAB316}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCB81A97-E7D4-4D0B-9471-A8B6708068AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCB81A97-E7D4-4D0B-9471-A8B6708068AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCB81A97-E7D4-4D0B-9471-A8B6708068AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCB81A97-E7D4-4D0B-9471-A8B6708068AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB51ABD4-9482-412F-80C6-84A5BBBC1813}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB51ABD4-9482-412F-80C6-84A5BBBC1813}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB51ABD4-9482-412F-80C6-84A5BBBC1813}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB51ABD4-9482-412F-80C6-84A5BBBC1813}.Release|Any CPU.Build.0 = Release|Any CPU
+		{338F1710-2004-21B8-52DB-E1CC21C4A1C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{338F1710-2004-21B8-52DB-E1CC21C4A1C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{338F1710-2004-21B8-52DB-E1CC21C4A1C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{338F1710-2004-21B8-52DB-E1CC21C4A1C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9676A6A4-1133-B86A-1196-7C0C8E6F1B8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9676A6A4-1133-B86A-1196-7C0C8E6F1B8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9676A6A4-1133-B86A-1196-7C0C8E6F1B8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9676A6A4-1133-B86A-1196-7C0C8E6F1B8F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFB2532F-279E-4BEF-AD87-592E28D2E908}
+	EndGlobalSection
+EndGlobal

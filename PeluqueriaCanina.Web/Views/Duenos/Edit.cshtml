@@ -1,0 +1,25 @@
+@model DuenoVM
+@{
+    ViewData["Title"] = "Editar dueño";
+}
+<h2 id="titulo-editar">Editar dueño</h2>
+
+<form method="post" asp-controller="Duenos" asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+    <div asp-validation-summary="ModelOnly" class="val"></div>
+
+    <label asp-for="NombreCompleto"></label>
+    <input asp-for="NombreCompleto" type="text" />
+    <span asp-validation-for="NombreCompleto" class="val"></span>
+
+    <label asp-for="Telefono"></label>
+    <input asp-for="Telefono" type="text" />
+    <span asp-validation-for="Telefono" class="val"></span>
+
+    <label asp-for="Email"></label>
+    <input asp-for="Email" type="text" />
+    <span asp-validation-for="Email" class="val"></span>
+
+    <button id="guardar" type="submit">Guardar cambios</button>
+    <a id="cancelar" class="btn" asp-action="Index">Cancelar</a>
+</form>

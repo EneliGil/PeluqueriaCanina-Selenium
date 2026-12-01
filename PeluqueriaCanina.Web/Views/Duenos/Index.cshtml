@@ -1,0 +1,40 @@
+@model List<PeluqueriaCanina.BLL.Modelos.Dueno>
+@{
+    ViewData["Title"] = "Dueños";
+}
+<h2 id="titulo-duenos">Dueños</h2>
+
+<form method="get" asp-controller="Duenos" asp-action="Index">
+    <input id="q" name="q" type="text" value="@ViewBag.Q" placeholder="Buscar por nombre o teléfono" />
+    <button id="buscar" type="submit">Buscar</button>
+    <a id="limpiar" class="btn" asp-action="Index">Limpiar</a>
+</form>
+
+<a id="nuevo-dueno" class="btn" asp-action="Create">Nuevo dueño</a>
+
+@if (!Model.Any())
+{
+    <p id="sin-resultados">No se encontraron dueños.</p>
+}
+else
+{
+    <table id="tabla-duenos">
+        <thead>
+            <tr><th>Nombre</th><th>Teléfono</th><th>Email</th><th>Acciones</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var d in Model)
+            {
+                <tr>
+                    <td>@d.NombreCompleto</td>
+                    <td>@d.Telefono</td>
+                    <td>@d.Email</td>
+                    <td>
+                        <a class="btn-editar" asp-action="Edit" asp-route-id="@d.Id">Editar</a> |
+                        <a class="btn-eliminar" asp-action="Delete" asp-route-id="@d.Id">Eliminar</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

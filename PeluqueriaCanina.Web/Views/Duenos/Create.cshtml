@@ -1,0 +1,25 @@
+@model DuenoVM
+@{
+    ViewData["Title"] = "Nuevo dueño";
+}
+<h2 id="titulo-crear">Nuevo dueño</h2>
+
+<form method="post" asp-controller="Duenos" asp-action="Create">
+
+    <div asp-validation-summary="ModelOnly" class="val"></div>
+
+    <label asp-for="NombreCompleto"></label>
+    <input asp-for="NombreCompleto" type="text" />
+    <span asp-validation-for="NombreCompleto" class="val"></span>
+
+    <label asp-for="Telefono"></label>
+    <input asp-for="Telefono" type="text" />
+    <span asp-validation-for="Telefono" class="val"></span>
+
+    <label asp-for="Email"></label>
+    <input asp-for="Email" type="text" />
+    <span asp-validation-for="Email" class="val"></span>
+
+    <button id="guardar" type="submit">Guardar</button>
+    <a id="cancelar" class="btn" asp-action="Index">Cancelar</a>
+</form>
